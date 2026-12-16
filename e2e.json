@@ -3,15 +3,15 @@
   {
    "panel": "openadmin",
    "label": "Admin panel (OpenAdmin)",
-   "started": "2026-12-16T14:11:33.297Z",
-   "duration_s": 13,
+   "started": "2026-12-16T22:03:35.487Z",
+   "duration_s": 12,
    "passed": 1,
    "failed": 1,
    "flaky": 0,
    "skipped": 643,
    "total": 645,
-   "commit": "6190d80",
-   "run_url": "https://github.com/stefanpejcic/openadmin/actions/runs/49815928313",
+   "commit": "6dc5d64",
+   "run_url": "https://github.com/stefanpejcic/openadmin/actions/runs/49915797990",
    "failed_tests": [
     {
      "file": "0-podman_delete_unused.spec.ts",
