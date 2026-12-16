@@ -1,5 +1,2101 @@
 [
 {
+"key": "GHSA-rfgr-cjwv-66j6|mobile-app|semver",
+"id": "GHSA-rfgr-cjwv-66j6",
+"aliases": [
+"CVE-2026-137201"
+],
+"component": "mobile-app",
+"source": "osv",
+"title": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+"severity": "MEDIUM",
+"affected": true,
+"detail": "semver 6.3.1, fixed in 5.7.3, 6.3.2, 7.8.6",
+"url": "https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6",
+"published": "2026-12-15T21:16:58Z",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-x956-5g5f-3c6r|Coraza WAF",
+"id": "GHSA-x956-5g5f-3c6r",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "XML body that ends before its root element closes is accepted without REQBODY_ERROR",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.4.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-x956-5g5f-3c6r",
+"published": "2026-12-16T15:24:26Z",
+"affected": null,
+"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-xr5r-w5hm-xvh5|Coraza WAF",
+"id": "GHSA-xr5r-w5hm-xvh5",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "XML encoding declaration with spaces around '=' is not detected",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-xr5r-w5hm-xvh5",
+"published": "2026-12-16T15:24:25Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-wxqm-h544-5x9f|Coraza WAF",
+"id": "GHSA-wxqm-h544-5x9f",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Line continuation before a blank line or end of input drops a directive",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-wxqm-h544-5x9f",
+"published": "2026-12-16T15:24:24Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-wqrv-943h-j5c6|Coraza WAF",
+"id": "GHSA-wqrv-943h-j5c6",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "FULL_REQUEST_LENGTH is always 0, so size rules on it never match",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-wqrv-943h-j5c6",
+"published": "2026-12-16T15:24:23Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-wfr5-mhjf-78rv|Coraza WAF",
+"id": "GHSA-wfr5-mhjf-78rv",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "MatchedRule.ErrorLog writes the rule message without escaping",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-wfr5-mhjf-78rv",
+"published": "2026-12-16T15:24:22Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-wfgm-rqhm-7g2r|Coraza WAF",
+"id": "GHSA-wfgm-rqhm-7g2r",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Argument names that PHP folds to another name are not matched by named ARGS selectors",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-wfgm-rqhm-7g2r",
+"published": "2026-12-16T15:24:22Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-v873-m98r-x44r|Coraza WAF",
+"id": "GHSA-v873-m98r-x44r",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase evaluation reads ARGS_COMBINED_SIZE and ENV only in phase 1",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-v873-m98r-x44r",
+"published": "2026-12-16T15:24:22Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-w2wg-wch9-gm79|Coraza WAF",
+"id": "GHSA-w2wg-wch9-gm79",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "setenv with a request value leaks C-heap memory on every match",
+"severity": "HIGH",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-w2wg-wch9-gm79",
+"published": "2026-12-16T15:24:22Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-v8r9-2qm7-5prq|Coraza WAF",
+"id": "GHSA-v8r9-2qm7-5prq",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "skipAfter with a rule id target never resumes evaluation",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-v8r9-2qm7-5prq",
+"published": "2026-12-16T15:24:22Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-w545-p4p4-58r5|Coraza WAF",
+"id": "GHSA-w545-p4p4-58r5",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase double-evaluation check has unbounded cost for chained rules",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-w545-p4p4-58r5",
+"published": "2026-12-16T15:24:22Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-rw83-ff5q-hfqg|Coraza WAF",
+"id": "GHSA-rw83-ff5q-hfqg",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "WrapHandler can send the response body after a phase 3 deny in an implicit WriteHeader",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-rw83-ff5q-hfqg",
+"published": "2026-12-16T15:24:20Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-rxjg-vxh2-gw26|Coraza WAF",
+"id": "GHSA-rxjg-vxh2-gw26",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@restpath reads regular expression metacharacters in the template",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-rxjg-vxh2-gw26",
+"published": "2026-12-16T15:24:20Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-r9vm-gpmh-3366|Coraza WAF",
+"id": "GHSA-r9vm-gpmh-3366",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@restpath keeps only the last value when several targets fill the same ARGS_PATH name",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-r9vm-gpmh-3366",
+"published": "2026-12-16T15:24:19Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-r77c-m3hp-c874|Coraza WAF",
+"id": "GHSA-r77c-m3hp-c874",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase chain deduplication ignores the key and drops matches",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-r77c-m3hp-c874",
+"published": "2026-12-16T15:24:19Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-r9cg-63p5-63x3|Coraza WAF",
+"id": "GHSA-r9cg-63p5-63x3",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "SecLang parser stops at a configuration line of 64 KiB or more without an error",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-r9cg-63p5-63x3",
+"published": "2026-12-16T15:24:19Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-r8gj-8pmq-7c8v|Coraza WAF",
+"id": "GHSA-r8gj-8pmq-7c8v",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "normalizePathWin drops a leading blank and slash from the path",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.8.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-r8gj-8pmq-7c8v",
+"published": "2026-12-16T15:24:18Z",
+"affected": null,
+"detail": "vulnerable >= 3.8.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-r64r-wccr-rx49|Coraza WAF",
+"id": "GHSA-r64r-wccr-rx49",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart filename* parameter with a non-ASCII-compatible charset is not flagged",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.8.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-r64r-wccr-rx49",
+"published": "2026-12-16T15:24:18Z",
+"affected": null,
+"detail": "vulnerable >= 3.8.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-r67q-cf5h-r4j9|Coraza WAF",
+"id": "GHSA-r67q-cf5h-r4j9",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "skipAfter stays active after the phase ends when its marker is not reached",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-r67q-cf5h-r4j9",
+"published": "2026-12-16T15:24:18Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-pj62-v432-f9q3|Coraza WAF",
+"id": "GHSA-pj62-v432-f9q3",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Macro keys are lower-cased under case_sensitive_args_keys and miss mixed-case arguments",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.2.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-pj62-v432-f9q3",
+"published": "2026-12-16T15:24:16Z",
+"affected": null,
+"detail": "vulnerable >= 3.2.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-q2jg-g3f5-w2fg|Coraza WAF",
+"id": "GHSA-q2jg-g3f5-w2fg",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "t:removeWhitespace keeps a raw 0xA0 byte and rewrites it as U+FFFD",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-q2jg-g3f5-w2fg",
+"published": "2026-12-16T15:24:16Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-mx2h-372h-vvhr|Coraza WAF",
+"id": "GHSA-mx2h-372h-vvhr",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@restpath on REQUEST_FILENAME cuts a path parameter at an encoded question mark",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.3.1, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-mx2h-372h-vvhr",
+"published": "2026-12-16T15:24:15Z",
+"affected": null,
+"detail": "vulnerable >= 3.3.1, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-jw4w-cm73-8xmp|Coraza WAF",
+"id": "GHSA-jw4w-cm73-8xmp",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "multipart/mixed request bodies are not parsed as multipart",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-jw4w-cm73-8xmp",
+"published": "2026-12-16T15:24:15Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-m45q-9cg6-r8j8|Coraza WAF",
+"id": "GHSA-m45q-9cg6-r8j8",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Regex keys on ARGS with capitals never match, and upper-case escapes in other regex keys are inverted",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-m45q-9cg6-r8j8",
+"published": "2026-12-16T15:24:15Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-p5vx-cfhh-3x39|Coraza WAF",
+"id": "GHSA-p5vx-cfhh-3x39",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Syslog audit writer over TCP lets request content form a separate syslog message",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.4.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-p5vx-cfhh-3x39",
+"published": "2026-12-16T15:24:15Z",
+"affected": null,
+"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-jpfr-2qr5-gw54|Coraza WAF",
+"id": "GHSA-jpfr-2qr5-gw54",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase evaluation ignores targets added by SecRuleUpdateTargetById",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-jpfr-2qr5-gw54",
+"published": "2026-12-16T15:24:15Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-m6g7-h3h5-f8m9|Coraza WAF",
+"id": "GHSA-m6g7-h3h5-f8m9",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Run-time target exclusions leak between concurrent transactions",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-m6g7-h3h5-f8m9",
+"published": "2026-12-16T15:24:15Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-jm7g-xc3j-9mh6|Coraza WAF",
+"id": "GHSA-jm7g-xc3j-9mh6",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Request header values keep leading and trailing white space",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-jm7g-xc3j-9mh6",
+"published": "2026-12-16T15:24:13Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-jmf7-m387-vqrx|Coraza WAF",
+"id": "GHSA-jmf7-m387-vqrx",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "t:normalizePath drops the trailing slash after a final dot segment",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-jmf7-m387-vqrx",
+"published": "2026-12-16T15:24:12Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-j6rf-42cg-5962|Coraza WAF",
+"id": "GHSA-j6rf-42cg-5962",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Long multipart part-header line is not flagged",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-j6rf-42cg-5962",
+"published": "2026-12-16T15:24:12Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-j7x2-x46f-qhcq|Coraza WAF",
+"id": "GHSA-j7x2-x46f-qhcq",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "The @rx operator never sets the ninth capture group TX:9",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-j7x2-x46f-qhcq",
+"published": "2026-12-16T15:24:12Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-j2rx-6h9q-w52p|Coraza WAF",
+"id": "GHSA-j2rx-6h9q-w52p",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "http middleware copies the buffered response body again on every write after a failed copy",
+"severity": "LOW",
+"ranges": [
+[
+">= 3.4.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-j2rx-6h9q-w52p",
+"published": "2026-12-16T15:24:11Z",
+"affected": null,
+"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-hr3f-35xh-wv3h|Coraza WAF",
+"id": "GHSA-hr3f-35xh-wv3h",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "XML body processor removes leading line breaks from text values",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-hr3f-35xh-wv3h",
+"published": "2026-12-16T15:24:11Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-hc98-vpwq-5cjf|Coraza WAF",
+"id": "GHSA-hc98-vpwq-5cjf",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase evaluation applies ARGS_NAMES exclusions to ARGS and the reverse",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.2.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-hc98-vpwq-5cjf",
+"published": "2026-12-16T15:24:11Z",
+"affected": null,
+"detail": "vulnerable >= 3.2.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-hxv9-gx4h-hpw4|Coraza WAF",
+"id": "GHSA-hxv9-gx4h-hpw4",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "String operators expand a multi-token macro argument once per inspected value",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-hxv9-gx4h-hpw4",
+"published": "2026-12-16T15:24:11Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-hc79-f2w8-647r|Coraza WAF",
+"id": "GHSA-hc79-f2w8-647r",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "t:utf8toUnicode replaces invalid UTF-8 bytes with a substitute instead of keeping them",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-hc79-f2w8-647r",
+"published": "2026-12-16T15:24:09Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-h7vp-j6r6-8762|Coraza WAF",
+"id": "GHSA-h7vp-j6r6-8762",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase evaluation reports the split ARGS halves as the matched variable name",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-h7vp-j6r6-8762",
+"published": "2026-12-16T15:24:09Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-g7hv-f99m-66cc|Coraza WAF",
+"id": "GHSA-g7hv-f99m-66cc",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "A solo allow also skips the rules of the logging phase",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-g7hv-f99m-66cc",
+"published": "2026-12-16T15:24:08Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-h6jr-ffqg-x3gx|Coraza WAF",
+"id": "GHSA-h6jr-ffqg-x3gx",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "JSON body processor copies key paths with quadratic cost",
+"severity": "HIGH",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-h6jr-ffqg-x3gx",
+"published": "2026-12-16T15:24:08Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-gvqj-wf68-gqjj|Coraza WAF",
+"id": "GHSA-gvqj-wf68-gqjj",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart part with filename* is filed as a file while Go net/http reads it as a form field",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.8.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-gvqj-wf68-gqjj",
+"published": "2026-12-16T15:24:08Z",
+"affected": null,
+"detail": "vulnerable >= 3.8.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-h3h6-2x2h-533p|Coraza WAF",
+"id": "GHSA-h3h6-2x2h-533p",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "skip shifts to the next rule when a rule in its window was removed at run time",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-h3h6-2x2h-533p",
+"published": "2026-12-16T15:24:08Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-gf8v-w523-3m8g|Coraza WAF",
+"id": "GHSA-gf8v-w523-3m8g",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "JSON body processor rescans nested values once per enclosing level",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-gf8v-w523-3m8g",
+"published": "2026-12-16T15:24:07Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-gj8p-9j3j-m438|Coraza WAF",
+"id": "GHSA-gj8p-9j3j-m438",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@rx patterns with non-UTF-8 byte escapes are compiled without the dotall and multiline flags",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-gj8p-9j3j-m438",
+"published": "2026-12-16T15:24:07Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-g553-2pgc-rw6v|Coraza WAF",
+"id": "GHSA-g553-2pgc-rw6v",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Opaque request target leaves REQUEST_FILENAME empty and sets no parse error",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-g553-2pgc-rw6v",
+"published": "2026-12-16T15:24:06Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-f93x-hc58-5f9r|Coraza WAF",
+"id": "GHSA-f93x-hc58-5f9r",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "REQUEST_URI keeps the scheme and host of an absolute-form request target",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-f93x-hc58-5f9r",
+"published": "2026-12-16T15:24:05Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-g26p-w5j7-2g8j|Coraza WAF",
+"id": "GHSA-g26p-w5j7-2g8j",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase build counts &ARGS and &ARGS_NAMES per source instead of in total",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-g26p-w5j7-2g8j",
+"published": "2026-12-16T15:24:05Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-f668-j86x-788r|Coraza WAF",
+"id": "GHSA-f668-j86x-788r",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@rx sends patterns with braced code-point escapes to the byte matcher",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.7.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-f668-j86x-788r",
+"published": "2026-12-16T15:24:04Z",
+"affected": null,
+"detail": "vulnerable >= 3.7.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-f765-73xr-67p8|Coraza WAF",
+"id": "GHSA-f765-73xr-67p8",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Rule parser drops a trailing blank from operator arguments",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-f765-73xr-67p8",
+"published": "2026-12-16T15:24:04Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-f4pr-472q-gvj5|Coraza WAF",
+"id": "GHSA-f4pr-472q-gvj5",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart boundary parameter read differently by other parsers is not flagged",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-f4pr-472q-gvj5",
+"published": "2026-12-16T15:24:04Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-f4rm-534x-hp48|Coraza WAF",
+"id": "GHSA-f4rm-534x-hp48",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "utf8toUnicode replaces invalid and overlong UTF-8 bytes with U+FFFD",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-f4rm-534x-hp48",
+"published": "2026-12-16T15:24:04Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-crm5-pjpw-px82|Coraza WAF",
+"id": "GHSA-crm5-pjpw-px82",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "t:removeComments does not remove a comment that starts right after another one",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-crm5-pjpw-px82",
+"published": "2026-12-16T15:24:03Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-cg77-q7qh-7w58|Coraza WAF",
+"id": "GHSA-cg77-q7qh-7w58",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart boundary text inside a line is not flagged",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-cg77-q7qh-7w58",
+"published": "2026-12-16T15:24:02Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-cj6x-9248-qp4j|Coraza WAF",
+"id": "GHSA-cj6x-9248-qp4j",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "XML body processor accepts undeclared entity references without a parse error",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-cj6x-9248-qp4j",
+"published": "2026-12-16T15:24:02Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-99wj-4rm8-hm5q|Coraza WAF",
+"id": "GHSA-99wj-4rm8-hm5q",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Collection keys that are not valid UTF-8 fold to the same lowercase key",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-99wj-4rm8-hm5q",
+"published": "2026-12-16T15:24:01Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-cg23-cv27-838v|Coraza WAF",
+"id": "GHSA-cg23-cv27-838v",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "t:lowercase and t:uppercase rewrite non-ASCII and invalid UTF-8 bytes",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-cg23-cv27-838v",
+"published": "2026-12-16T15:24:01Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-c7fr-6q72-h2xw|Coraza WAF",
+"id": "GHSA-c7fr-6q72-h2xw",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@rx does not expand macros in its pattern",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-c7fr-6q72-h2xw",
+"published": "2026-12-16T15:24:01Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-9833-hx75-8r3x|Coraza WAF",
+"id": "GHSA-9833-hx75-8r3x",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart part name is lower-cased once per part header, giving quadratic CPU cost",
+"severity": "HIGH",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-9833-hx75-8r3x",
+"published": "2026-12-16T15:24:00Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-9qv4-x33h-8gwq|Coraza WAF",
+"id": "GHSA-9qv4-x33h-8gwq",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "A raw # in the request target hides the query string from rules",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-9qv4-x33h-8gwq",
+"published": "2026-12-16T15:24:00Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-94qx-v882-xgh3|Coraza WAF",
+"id": "GHSA-94qx-v882-xgh3",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "OCSF audit log formatter dereferences missing match data",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.4.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-94qx-v882-xgh3",
+"published": "2026-12-16T15:24:00Z",
+"affected": null,
+"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-92h4-p5g8-m828|Coraza WAF",
+"id": "GHSA-92h4-p5g8-m828",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "A backslash at the end of a quoted action value hides the actions after it",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-92h4-p5g8-m828",
+"published": "2026-12-16T15:23:59Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-9275-h9m8-p6rh|Coraza WAF",
+"id": "GHSA-9275-h9m8-p6rh",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "HTTP middleware passes uninspected request trailers to the handler",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-9275-h9m8-p6rh",
+"published": "2026-12-16T15:23:58Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-8r4w-h428-g8g3|Coraza WAF",
+"id": "GHSA-8r4w-h428-g8g3",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "XML text split by comments or CDATA is not joined for inspection",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-8r4w-h428-g8g3",
+"published": "2026-12-16T15:23:58Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-8j8m-6h6g-rfcc|Coraza WAF",
+"id": "GHSA-8j8m-6h6g-rfcc",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart filename parameter with non-standard spacing is not flagged",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-8j8m-6h6g-rfcc",
+"published": "2026-12-16T15:23:57Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-8f8p-rc9h-jxfx|Coraza WAF",
+"id": "GHSA-8f8p-rc9h-jxfx",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@validateSchema shares a compiled schema across transactions without locking",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.4.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-8f8p-rc9h-jxfx",
+"published": "2026-12-16T15:23:57Z",
+"affected": null,
+"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-8xm8-jx8h-fq66|Coraza WAF",
+"id": "GHSA-8xm8-jx8h-fq66",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "HTTP middleware leaves SERVER_ADDR and SERVER_PORT empty",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-8xm8-jx8h-fq66",
+"published": "2026-12-16T15:23:57Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-8cw8-7vc3-56pv|Coraza WAF",
+"id": "GHSA-8cw8-7vc3-56pv",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Single quotes in multipart Content-Disposition make Coraza and PHP disagree on field or file",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-8cw8-7vc3-56pv",
+"published": "2026-12-16T15:23:57Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-7xrh-q7wf-g6rf|Coraza WAF",
+"id": "GHSA-7xrh-q7wf-g6rf",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart FILES_SIZES overwrite lets a same-name file bypass per-file size rules",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-7xrh-q7wf-g6rf",
+"published": "2026-12-16T15:23:57Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-7325-r9vj-cgpp|Coraza WAF",
+"id": "GHSA-7325-r9vj-cgpp",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "HTTP middleware leaves Host out of REQUEST_HEADERS when its value is empty",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-7325-r9vj-cgpp",
+"published": "2026-12-16T15:23:55Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-79xr-gp55-gvjv|Coraza WAF",
+"id": "GHSA-79xr-gp55-gvjv",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "FULL_REQUEST, AUTH_TYPE and PATH_INFO are never populated",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-79xr-gp55-gvjv",
+"published": "2026-12-16T15:23:55Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-77r9-6fg8-qc32|Coraza WAF",
+"id": "GHSA-77r9-6fg8-qc32",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "t:removeComments ends a C-style comment at an HTML comment terminator",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-77r9-6fg8-qc32",
+"published": "2026-12-16T15:23:54Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-77g8-6c73-226c|Coraza WAF",
+"id": "GHSA-77g8-6c73-226c",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "TX:0 to TX:10 exist before any capture, so a rule counting a missing capture never matches",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-77g8-6c73-226c",
+"published": "2026-12-16T15:23:54Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-6qxq-vj9m-fwjv|Coraza WAF",
+"id": "GHSA-6qxq-vj9m-fwjv",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart part header name containing a space raises no MULTIPART_STRICT_ERROR",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6qxq-vj9m-fwjv",
+"published": "2026-12-16T15:23:53Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-6vgf-w5jm-c73f|Coraza WAF",
+"id": "GHSA-6vgf-w5jm-c73f",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "t:normalizePathWin drops the parent reference of a drive-relative path",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.8.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6vgf-w5jm-c73f",
+"published": "2026-12-16T15:23:53Z",
+"affected": null,
+"detail": "vulnerable >= 3.8.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-6x9j-3xrj-6429|Coraza WAF",
+"id": "GHSA-6x9j-3xrj-6429",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart processor misreads Content-Disposition parameter names and types",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6x9j-3xrj-6429",
+"published": "2026-12-16T15:23:53Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-7734-j387-57m9|Coraza WAF",
+"id": "GHSA-7734-j387-57m9",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Body processor selection rules miss a Content-Type with leading Unicode white space",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-7734-j387-57m9",
+"published": "2026-12-16T15:23:53Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-6mcm-5v9h-vh74|Coraza WAF",
+"id": "GHSA-6mcm-5v9h-vh74",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart part-header lines ended by a bare LF are not flagged",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6mcm-5v9h-vh74",
+"published": "2026-12-16T15:23:51Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-6qr9-75qr-2cxg|Coraza WAF",
+"id": "GHSA-6qr9-75qr-2cxg",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Folded multipart part header lines do not set MULTIPART_STRICT_ERROR",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-6qr9-75qr-2cxg",
+"published": "2026-12-16T15:23:51Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-5cfh-hv76-qvwv|Coraza WAF",
+"id": "GHSA-5cfh-hv76-qvwv",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "HTTP middleware rebuilds a request-target that starts with // as an absolute URI",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-5cfh-hv76-qvwv",
+"published": "2026-12-16T15:23:51Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-476w-rjr7-28gj|Coraza WAF",
+"id": "GHSA-476w-rjr7-28gj",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "http middleware leaves response headers with non-canonical keys in place after an interruption",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.2.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-476w-rjr7-28gj",
+"published": "2026-12-16T15:23:50Z",
+"affected": null,
+"detail": "vulnerable >= 3.2.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-4hh9-mcr9-r7qf|Coraza WAF",
+"id": "GHSA-4hh9-mcr9-r7qf",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "HTTP middleware sends response headers that phase 3 did not inspect",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.1.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-4hh9-mcr9-r7qf",
+"published": "2026-12-16T15:23:50Z",
+"affected": null,
+"detail": "vulnerable >= 3.1.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-46hp-fr95-c3w9|Coraza WAF",
+"id": "GHSA-46hp-fr95-c3w9",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Relative setvar wraps a TX counter on integer overflow",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-46hp-fr95-c3w9",
+"published": "2026-12-16T15:23:50Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-5jrw-38v3-xj72|Coraza WAF",
+"id": "GHSA-5jrw-38v3-xj72",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase evaluation skips chained targets that are filled after the chain's first phase",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-5jrw-38v3-xj72",
+"published": "2026-12-16T15:23:50Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-5jw3-qm44-qcxx|Coraza WAF",
+"id": "GHSA-5jw3-qm44-qcxx",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "urlencoded body processor drops an argument whose name differs from another only in letter case",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-5jw3-qm44-qcxx",
+"published": "2026-12-16T15:23:50Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3vxq-gfx4-w82x|Coraza WAF",
+"id": "GHSA-3vxq-gfx4-w82x",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Cookie parser trims a leading space that net/http keeps in the cookie value",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.8.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3vxq-gfx4-w82x",
+"published": "2026-12-16T15:23:47Z",
+"affected": null,
+"detail": "vulnerable >= 3.8.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3pmc-j95f-gx8g|Coraza WAF",
+"id": "GHSA-3pmc-j95f-gx8g",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multipart body that ends inside a part header block is not flagged",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3pmc-j95f-gx8g",
+"published": "2026-12-16T15:23:47Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3hrg-2gr4-m5mx|Coraza WAF",
+"id": "GHSA-3hrg-2gr4-m5mx",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase evaluation drops ARGS_PATH from rules that target ARGS",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3hrg-2gr4-m5mx",
+"published": "2026-12-16T15:23:47Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3mq2-3vv7-mcf8|Coraza WAF",
+"id": "GHSA-3mq2-3vv7-mcf8",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "setenv does not expand macros in the variable name",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3mq2-3vv7-mcf8",
+"published": "2026-12-16T15:23:47Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3jc2-52pg-prmc|Coraza WAF",
+"id": "GHSA-3jc2-52pg-prmc",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@validateSchema validates the parsed request body instead of the rule's variable",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.4.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3jc2-52pg-prmc",
+"published": "2026-12-16T15:23:46Z",
+"affected": null,
+"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3mv2-px53-9pfm|Coraza WAF",
+"id": "GHSA-3mv2-px53-9pfm",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@validateNid stops after ten candidates and numbers its capture by candidate",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3mv2-px53-9pfm",
+"published": "2026-12-16T15:23:46Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-4346-9327-m44c|Coraza WAF",
+"id": "GHSA-4346-9327-m44c",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Target exclusions ignore case in builds with case-sensitive argument keys",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.2.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-4346-9327-m44c",
+"published": "2026-12-16T15:23:46Z",
+"affected": null,
+"detail": "vulnerable >= 3.2.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-44c3-hgxx-vp28|Coraza WAF",
+"id": "GHSA-44c3-hgxx-vp28",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@validateSchema validates JSON documents of unbounded width",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.4.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-44c3-hgxx-vp28",
+"published": "2026-12-16T15:23:46Z",
+"affected": null,
+"detail": "vulnerable >= 3.4.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-27h8-q3p9-wx4g|Coraza WAF",
+"id": "GHSA-27h8-q3p9-wx4g",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "MATCHED_VAR_NAME reports REQUEST_XML for a match through XML",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-27h8-q3p9-wx4g",
+"published": "2026-12-16T15:23:43Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-2ch7-3w32-hp44|Coraza WAF",
+"id": "GHSA-2ch7-3w32-hp44",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "XML body processor does not normalise whitespace in attribute values",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-2ch7-3w32-hp44",
+"published": "2026-12-16T15:23:43Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-2vq9-cx49-g4gr|Coraza WAF",
+"id": "GHSA-2vq9-cx49-g4gr",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@restpath matches its path template anywhere in the value, not from the start",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-2vq9-cx49-g4gr",
+"published": "2026-12-16T15:23:43Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3h53-cwpg-pcm8|Coraza WAF",
+"id": "GHSA-3h53-cwpg-pcm8",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "@inspectFile treats a non-zero exit status as no match",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.3.3, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3h53-cwpg-pcm8",
+"published": "2026-12-16T15:23:43Z",
+"affected": null,
+"detail": "vulnerable >= 3.3.3, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-2pff-7gg5-xxqp|Coraza WAF",
+"id": "GHSA-2pff-7gg5-xxqp",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase evaluation skips the last chain rule's actions when a chain is re-evaluated",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-2pff-7gg5-xxqp",
+"published": "2026-12-16T15:23:43Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3gxj-xf5g-hxv4|Coraza WAF",
+"id": "GHSA-3gxj-xf5g-hxv4",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "Multiphase evaluation runs rules before the variables in their macros are set",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3gxj-xf5g-hxv4",
+"published": "2026-12-16T15:23:43Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-3c8f-9qqq-84pv|Coraza WAF",
+"id": "GHSA-3c8f-9qqq-84pv",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "ARGS_COMBINED_SIZE does not count the values in ARGS_PATH",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-3c8f-9qqq-84pv",
+"published": "2026-12-16T15:23:43Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-269p-8pf3-v476|Coraza WAF",
+"id": "GHSA-269p-8pf3-v476",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "matchVariable keeps one copy of a long variable key per matched value",
+"severity": "HIGH",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-269p-8pf3-v476",
+"published": "2026-12-16T15:23:43Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
+"key": "GHSA-vxff-vvgh-c3c4|Coraza WAF",
+"id": "GHSA-vxff-vvgh-c3c4",
+"aliases": [],
+"component": "Coraza WAF",
+"source": "ghsa",
+"title": "MATCHED_VAR_NAME has no colon for a collection element with an empty key",
+"severity": "MEDIUM",
+"ranges": [
+[
+">= 3.0.0, <= 3.8.1",
+"3.8.2"
+]
+],
+"url": "https://github.com/corazawaf/coraza/security/advisories/GHSA-vxff-vvgh-c3c4",
+"published": "2026-12-16T15:23:29Z",
+"affected": null,
+"detail": "vulnerable >= 3.0.0, <= 3.8.1, fixed in 3.8.2",
+"first_seen": "2026-12-16T16:00:40+00:00",
+"status": "open"
+},
+{
 "key": "CVE-2026-31789|corentinth/it-tools:latest|libcrypto3",
 "id": "CVE-2026-31789",
 "component": "corentinth/it-tools:latest",
@@ -3974,1383 +6070,6 @@
 ],
 "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61637",
 "published": "2026-02-03T00:16:09.480",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61638|MediaWiki",
-"id": "CVE-2025-61638",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki, Wikimedia Foundation Parsoid. This vulnerability is associated with program files includes/parser/S",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.14"
-},
-{
-"v": "*",
-"si": "1.39.15",
-"ee": "1.43.4"
-},
-{
-"v": "*",
-"si": "1.43.5",
-"ee": "1.44.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61638",
-"published": "2026-02-03T00:16:09.617",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61639|MediaWiki",
-"id": "CVE-2025-61639",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/logging/ManualLogEntry.Php, includes/recentchanges/RecentChangeFactory.",
-"severity": "LOW",
-"score": 1.7,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.14"
-},
-{
-"v": "*",
-"si": "1.39.15",
-"ee": "1.43.4"
-},
-{
-"v": "*",
-"si": "1.43.5",
-"ee": "1.44.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61639",
-"published": "2026-02-03T00:16:09.753",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61640|MediaWiki",
-"id": "CVE-2025-61640",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.Rcfilters/ui/RclToOrFro",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.14"
-},
-{
-"v": "*",
-"si": "1.39.15",
-"ee": "1.43.4"
-},
-{
-"v": "*",
-"si": "1.43.5",
-"ee": "1.44.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61640",
-"published": "2026-02-03T00:16:09.890",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61641|MediaWiki",
-"id": "CVE-2025-61641",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/api/ApiQueryAllPages.Php.\n\nThis issue affects MediaWiki: from * before 1.39.14, 1.43.4, 1.44.1.",
-"severity": "LOW",
-"score": 1.7,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.14"
-},
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.4"
-},
-{
-"v": "1.44.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61641",
-"published": "2026-02-03T00:16:10.020",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61642|MediaWiki",
-"id": "CVE-2025-61642",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/htmlform/CodexHTMLForm.Php, includes/h",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.14"
-},
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.4"
-},
-{
-"v": "1.44.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61642",
-"published": "2026-02-03T00:16:10.140",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61643|MediaWiki",
-"id": "CVE-2025-61643",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/recentchanges/RecentChangeRCFeedNotifier.Php.\n\nThis issue affects MediaWiki: from * before 1.39.14, 1.43.4, 1.44.1.",
-"severity": "LOW",
-"score": 2.7,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.14"
-},
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.4"
-},
-{
-"v": "1.44.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61643",
-"published": "2026-02-03T00:16:10.270",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-11261|MediaWiki",
-"id": "CVE-2025-11261",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.Language/mediawiki.Lang",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.15"
-},
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.5"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.2"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-11261",
-"published": "2026-02-03T01:15:57.483",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61645|MediaWiki",
-"id": "CVE-2025-61645",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/pager/CodexTablePager.Php.\n\nThis issue",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.44.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61645",
-"published": "2026-02-03T01:15:58.433",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61646|MediaWiki",
-"id": "CVE-2025-61646",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/RecentChanges/EnhancedChangesList.Php.\n\nThis issue affects MediaWiki: from * before 1.39.14, 1.43.4, 1.44.1.",
-"severity": "LOW",
-"score": 1.2,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.14"
-},
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.4"
-},
-{
-"v": "1.44.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61646",
-"published": "2026-02-03T01:15:58.560",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-67475|MediaWiki",
-"id": "CVE-2025-67475",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/CommentFormatter/CommentParser.Php.\n\nT",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.39.0",
-"ee": "1.39.16"
-},
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.6"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.3"
-},
-{
-"v": "1.45.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-67475",
-"published": "2026-02-03T02:16:08.457",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-67476|MediaWiki",
-"id": "CVE-2025-67476",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/Import/ImportableOldRevisionImporter.Php.\n\nThis issue affects MediaWiki: from * before 1.44.3, 1.45.1.",
-"severity": "LOW",
-"score": 1.3,
-"ranges": [
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.3"
-},
-{
-"v": "1.45.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-67476",
-"published": "2026-02-03T02:16:08.590",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-67477|MediaWiki",
-"id": "CVE-2025-67477",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.Special.Apisandbox/ApiS",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.3"
-},
-{
-"v": "1.45.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-67477",
-"published": "2026-02-03T02:16:08.707",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-67480|MediaWiki",
-"id": "CVE-2025-67480",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/Api/ApiQueryRevisionsBase.Php.\n\nThis issue affects MediaWiki: from * before 1.39.16, 1.43.6, 1.44.3, 1.45.1.",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.39.0",
-"ee": "1.39.16"
-},
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.6"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.3"
-},
-{
-"v": "1.45.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-67480",
-"published": "2026-02-03T02:16:09.083",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-67481|MediaWiki",
-"id": "CVE-2025-67481",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.JqueryMsg/mediawiki.Jqu",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.39.0",
-"ee": "1.39.16"
-},
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.6"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.3"
-},
-{
-"v": "1.45.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-67481",
-"published": "2026-02-03T02:16:09.207",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-67483|MediaWiki",
-"id": "CVE-2025-67483",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.Page.Preview.Js.\n\nThis ",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.6"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.3"
-},
-{
-"v": "1.45.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-67483",
-"published": "2026-02-03T02:16:09.467",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-67484|MediaWiki",
-"id": "CVE-2025-67484",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/Api/ApiFormatXml.Php.\n\nThis issue affects MediaWiki: from * before 1.39.16, 1.43.6, 1.44.3, 1.45.1.",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.39.0",
-"ee": "1.39.16"
-},
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.6"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.3"
-},
-{
-"v": "1.45.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-67484",
-"published": "2026-02-03T02:16:09.593",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-34087|MediaWiki",
-"id": "CVE-2026-34087",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation OATHAuth.\n\nThis issue affects OATHAuth: from * before 1.43.7, 1.44.4, 1.45.2.",
-"severity": "MEDIUM",
-"score": 5.1,
-"ranges": [
-{
-"v": "*",
-"ee": "1.43.7"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.4"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.2"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34087",
-"published": "2026-05-11T16:17:30.023",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-34088|MediaWiki",
-"id": "CVE-2026-34088",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.\n\nThis issue affects MediaWiki: from * before 1.43.7, 1.44.4, 1.45.2.",
-"severity": "LOW",
-"score": 1.3,
-"ranges": [
-{
-"v": "*",
-"ee": "1.43.7"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.4"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.2"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34088",
-"published": "2026-05-11T16:17:30.157",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-34091|MediaWiki",
-"id": "CVE-2026-34091",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.\n\nThis issue affects MediaWiki: from * before 1.43.7, 1.44.4, 1.45.2.",
-"severity": "MEDIUM",
-"score": 5.5,
-"ranges": [
-{
-"v": "*",
-"ee": "1.43.7"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.4"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.2"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34091",
-"published": "2026-05-11T16:17:30.537",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-34092|MediaWiki",
-"id": "CVE-2026-34092",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files includes/Skin/Skin.Php.\n\n\n\nThis issue affects MediaWiki: from * before 1.43.7,",
-"severity": "LOW",
-"score": 2.1,
-"ranges": [
-{
-"v": "*",
-"ee": "1.43.7"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.4"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.2"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34092",
-"published": "2026-05-11T16:17:30.663",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-34093|MediaWiki",
-"id": "CVE-2026-34093",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files includes/Specials/SpecialUserRights.Php.\n\n\n\nThis issue affects MediaWiki: from",
-"severity": "LOW",
-"score": 1.1,
-"ranges": [
-{
-"v": "*",
-"ee": "1.43.7"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.4"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.2"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34093",
-"published": "2026-05-11T18:16:31.963",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-34094|MediaWiki",
-"id": "CVE-2026-34094",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files includes/Page/Article.Php.\n\n\n\nThis issue affects MediaWiki: from * before 1.43.7, 1.44.4, 1.45.2.",
-"severity": "LOW",
-"score": 2.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.43.7"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.4"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.2"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34094",
-"published": "2026-05-11T18:16:32.100",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-34095|MediaWiki",
-"id": "CVE-2026-34095",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files includes/Actions/ActionEntryPoint.Php, includes/Request/FauxResponse.Php.\n\n\n\nThis issue affects MediaWiki: from * before 1.43.7, 1.44.4, ",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.43.7"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.4"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.2"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34095",
-"published": "2026-05-11T18:16:32.223",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58518|MediaWiki",
-"id": "CVE-2026-58518",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Cross-Site request forgery (CSRF) vulnerability in The Wikimedia Foundation Mediawiki - RedirectManager Extension allows Cross Site Request Forgery.\n\nThis issue affects Mediawiki - RedirectManager Extension: from * before 1.3.3.",
-"severity": "MEDIUM",
-"score": 6.9,
-"ranges": [
-{
-"v": "*",
-"ee": "1.3.3"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58518",
-"published": "2026-07-01T05:16:22.970",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-13706|MediaWiki",
-"id": "CVE-2026-13706",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper input validation vulnerability in Wikimedia Foundation UrlShortener.\n\n This vulnerability is associated with program files includes/UrlShortenerUtils.Php.",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13706",
-"published": "2026-07-01T16:16:31.617",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-13707|MediaWiki",
-"id": "CVE-2026-13707",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Session fixation vulnerability in Wikimedia Foundation OAuth.\n\n This vulnerability is associated with program files src/Backend/MWOAuthServer.Php.\n\n\n\nThis issue affects OAuth: from * through 1.46.0, 1.45.4, 1.44.6, 1.43.9.",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13707",
-"published": "2026-07-01T16:16:31.743",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58024|MediaWiki",
-"id": "CVE-2026-58024",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files includes/Api/ApiUserrights.Php.\n\n\n\nThis issue affects MediaWiki: from * before",
-"severity": "MEDIUM",
-"score": 5.1,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58024",
-"published": "2026-07-01T16:16:49.583",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58025|MediaWiki",
-"id": "CVE-2026-58025",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Deserialization of untrusted data vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files includes/Import/WikiImporter.Php, includes/Import/WikiRevision.Php, includes/Logging/LogEntryBase.Php.\n",
-"severity": "MEDIUM",
-"score": 5.9,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58025",
-"published": "2026-07-01T16:16:49.703",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58026|MediaWiki",
-"id": "CVE-2026-58026",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files includes/Parser/Parser.Php.\n\n\n\nThis issue affects MediaWiki: from * before 1.4",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58026",
-"published": "2026-07-01T16:16:49.820",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58027|MediaWiki",
-"id": "CVE-2026-58027",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation AbuseFilter.\n\n This vulnerability is associated with program files includes/Api/QueryAbuseFilters.Php.\n\n\n\nThis issue affects AbuseFilter: from ",
-"severity": "MEDIUM",
-"score": 5.3,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58027",
-"published": "2026-07-01T16:16:49.947",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58028|MediaWiki",
-"id": "CVE-2026-58028",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki, Wikimedia Foundation CentralAuth.\n\n This vulnerability is associated with program files includes/Ap",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58028",
-"published": "2026-07-01T16:16:50.077",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58029|MediaWiki",
-"id": "CVE-2026-58029",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files includes/Api/ApiChangeAuthenticationData.Php, includes/Api/ApiLinkAccount.Php, includes/Api/ApiRemoveAuthenticationData.Php, includes/Spe",
-"severity": "MEDIUM",
-"score": 5.3,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58029",
-"published": "2026-07-01T16:16:50.197",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58030|MediaWiki",
-"id": "CVE-2026-58030",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation SyntaxHighlight_GeSHi.\n\n This vulnerability is associated with program files includes/SyntaxHighlight.Php.\n\n\n\n",
-"severity": "MEDIUM",
-"score": 5.3,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58030",
-"published": "2026-07-01T16:16:50.310",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58032|MediaWiki",
-"id": "CVE-2026-58032",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files resources/src/mediawiki.Api/index.Js.\n\n\n\nThis",
-"severity": "MEDIUM",
-"score": 5.3,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58032",
-"published": "2026-07-01T16:16:50.520",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58033|MediaWiki",
-"id": "CVE-2026-58033",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files includes/Actions/InfoAction.Php.\n\n\n\nThis issue affects MediaWiki: from * befor",
-"severity": "MEDIUM",
-"score": 5.3,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58033",
-"published": "2026-07-01T16:16:50.627",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58037|MediaWiki",
-"id": "CVE-2026-58037",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki.\n\n This vulnerability is associated with program files includes/Language/Language.Php, includes/Logg",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58037",
-"published": "2026-07-01T16:16:51.063",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58038|MediaWiki",
-"id": "CVE-2026-58038",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation timeline.\n\n This vulnerability is associated with program files includes/Timeline.Php, scripts/EasyTimeline.Pl",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-},
-{
-"v": "1.46.0"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58038",
-"published": "2026-07-01T16:16:51.173",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-8857|MediaWiki",
-"id": "CVE-2026-8857",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "A vulnerability in Wikimedia Foundation timeline.\n\n This vulnerability is associated with program files scripts/EasyTimeline.Pl, includes/Timeline.Php.\n\n\n\nThis issue affects timeline: from * before 1.46.0, 1.45.4, 1.44.6, 1.43.9.",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-8857",
-"published": "2026-07-01T16:16:53.847",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58520|MediaWiki",
-"id": "CVE-2026-58520",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "URL redirection to untrusted site ('open redirect') vulnerability in The Wikimedia Foundation Mediawiki - UrlShortener Extension allows Cross-Site Flashing.\n\nThis issue affects Mediawiki - UrlShortener Extension: from * before 1.43.9, 1.44.",
-"severity": "MEDIUM",
-"score": 6.9,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58520",
-"published": "2026-07-01T18:16:35.983",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58521|MediaWiki",
-"id": "CVE-2026-58521",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in The Wikimedia Foundation Mediawiki - Cargo Extension allows SQL Injection.\n\nThis issue affects Mediawiki - Cargo Extension: from * before ",
-"severity": "MEDIUM",
-"score": 6.9,
-"ranges": [],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58521",
-"published": "2026-07-01T18:16:36.107",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-14358|MediaWiki",
-"id": "CVE-2026-14358",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in The Wikimedia Foundation Mediawiki - Charts Extension allows Cross-Site Scripting (XSS).\n\nThis issue affects Mediawiki - Charts Extension:",
-"severity": "MEDIUM",
-"score": 6.9,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14358",
-"published": "2026-07-01T19:16:50.073",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-58517|MediaWiki",
-"id": "CVE-2026-58517",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper neutralization of input terminators vulnerability in The Wikimedia Foundation Mediawiki - WikiLambda Extension allows Authentication Bypass.\n\nThis issue affects Mediawiki - WikiLambda Extension: from * before 1.43.9,1.44.6,1.45.4.",
-"severity": "MEDIUM",
-"score": 6.9,
-"ranges": [
-{
-"v": "*",
-"si": "1.43.0",
-"ee": "1.43.9"
-},
-{
-"v": "*",
-"si": "1.44.0",
-"ee": "1.44.6"
-},
-{
-"v": "*",
-"si": "1.45.0",
-"ee": "1.45.4"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58517",
-"published": "2026-07-01T19:16:57.063",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-14363|MediaWiki",
-"id": "CVE-2026-14363",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in The Wikimedia Foundation Mediawiki - Cargo Extension allows SQL Injection.\n\nThis issue affects Mediawiki - Cargo Extension: from * before ",
-"severity": "MEDIUM",
-"score": 6.9,
-"ranges": [],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14363",
-"published": "2026-07-01T20:17:08.330",
 "aliases": [],
 "affected": null,
 "detail": "version not pinned, check",

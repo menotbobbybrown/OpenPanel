@@ -1,6 +1,206 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>OpenPanel vulnerability feed</title><id>urn:openpanel-vulnfeed</id>
-<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-15T06:48:44+00:00</updated>
+<link href="https://openpanel.com/security/vulnerabilities/"/><updated>2026-12-16T16:00:40+00:00</updated>
+<entry><id>urn:openpanel-vulnfeed:GHSA-rfgr-cjwv-66j6|mobile-app|semver</id><title>[MEDIUM] mobile-app: GHSA-rfgr-cjwv-66j6</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://osv.dev/vulnerability/GHSA-rfgr-cjwv-66j6"/><summary>Affects our version. semver 6.3.1, fixed in 5.7.3, 6.3.2, 7.8.6. node-semver has Regular Expression Denial of Service (ReDoS) in range parsing</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-x956-5g5f-3c6r|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-x956-5g5f-3c6r</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-x956-5g5f-3c6r"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. XML body that ends before its root element closes is accepted without REQBODY_ERROR</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-xr5r-w5hm-xvh5|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-xr5r-w5hm-xvh5</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-xr5r-w5hm-xvh5"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. XML encoding declaration with spaces around &#x27;=&#x27; is not detected</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-wxqm-h544-5x9f|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-wxqm-h544-5x9f</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-wxqm-h544-5x9f"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Line continuation before a blank line or end of input drops a directive</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-wqrv-943h-j5c6|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-wqrv-943h-j5c6</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-wqrv-943h-j5c6"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. FULL_REQUEST_LENGTH is always 0, so size rules on it never match</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-wfr5-mhjf-78rv|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-wfr5-mhjf-78rv</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-wfr5-mhjf-78rv"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. MatchedRule.ErrorLog writes the rule message without escaping</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-wfgm-rqhm-7g2r|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-wfgm-rqhm-7g2r</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-wfgm-rqhm-7g2r"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Argument names that PHP folds to another name are not matched by named ARGS selectors</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-v873-m98r-x44r|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-v873-m98r-x44r</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-v873-m98r-x44r"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation reads ARGS_COMBINED_SIZE and ENV only in phase 1</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-w2wg-wch9-gm79|Coraza WAF</id><title>[HIGH] Coraza WAF: GHSA-w2wg-wch9-gm79</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-w2wg-wch9-gm79"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. setenv with a request value leaks C-heap memory on every match</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-v8r9-2qm7-5prq|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-v8r9-2qm7-5prq</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-v8r9-2qm7-5prq"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. skipAfter with a rule id target never resumes evaluation</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-w545-p4p4-58r5|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-w545-p4p4-58r5</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-w545-p4p4-58r5"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase double-evaluation check has unbounded cost for chained rules</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-rw83-ff5q-hfqg|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-rw83-ff5q-hfqg</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-rw83-ff5q-hfqg"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. WrapHandler can send the response body after a phase 3 deny in an implicit WriteHeader</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-rxjg-vxh2-gw26|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-rxjg-vxh2-gw26</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-rxjg-vxh2-gw26"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. @restpath reads regular expression metacharacters in the template</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-r9vm-gpmh-3366|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-r9vm-gpmh-3366</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-r9vm-gpmh-3366"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. @restpath keeps only the last value when several targets fill the same ARGS_PATH name</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-r77c-m3hp-c874|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-r77c-m3hp-c874</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-r77c-m3hp-c874"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase chain deduplication ignores the key and drops matches</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-r9cg-63p5-63x3|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-r9cg-63p5-63x3</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-r9cg-63p5-63x3"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. SecLang parser stops at a configuration line of 64 KiB or more without an error</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-r8gj-8pmq-7c8v|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-r8gj-8pmq-7c8v</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-r8gj-8pmq-7c8v"/><summary>vulnerable &gt;= 3.8.0, &lt;= 3.8.1, fixed in 3.8.2. normalizePathWin drops a leading blank and slash from the path</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-r64r-wccr-rx49|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-r64r-wccr-rx49</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-r64r-wccr-rx49"/><summary>vulnerable &gt;= 3.8.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart filename* parameter with a non-ASCII-compatible charset is not flagged</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-r67q-cf5h-r4j9|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-r67q-cf5h-r4j9</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-r67q-cf5h-r4j9"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. skipAfter stays active after the phase ends when its marker is not reached</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-pj62-v432-f9q3|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-pj62-v432-f9q3</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-pj62-v432-f9q3"/><summary>vulnerable &gt;= 3.2.0, &lt;= 3.8.1, fixed in 3.8.2. Macro keys are lower-cased under case_sensitive_args_keys and miss mixed-case arguments</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-q2jg-g3f5-w2fg|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-q2jg-g3f5-w2fg</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-q2jg-g3f5-w2fg"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. t:removeWhitespace keeps a raw 0xA0 byte and rewrites it as U+FFFD</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-mx2h-372h-vvhr|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-mx2h-372h-vvhr</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-mx2h-372h-vvhr"/><summary>vulnerable &gt;= 3.3.1, &lt;= 3.8.1, fixed in 3.8.2. @restpath on REQUEST_FILENAME cuts a path parameter at an encoded question mark</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-jw4w-cm73-8xmp|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-jw4w-cm73-8xmp</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-jw4w-cm73-8xmp"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. multipart/mixed request bodies are not parsed as multipart</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-m45q-9cg6-r8j8|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-m45q-9cg6-r8j8</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-m45q-9cg6-r8j8"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Regex keys on ARGS with capitals never match, and upper-case escapes in other regex keys are inverted</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-p5vx-cfhh-3x39|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-p5vx-cfhh-3x39</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-p5vx-cfhh-3x39"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. Syslog audit writer over TCP lets request content form a separate syslog message</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-jpfr-2qr5-gw54|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-jpfr-2qr5-gw54</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-jpfr-2qr5-gw54"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation ignores targets added by SecRuleUpdateTargetById</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-m6g7-h3h5-f8m9|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-m6g7-h3h5-f8m9</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-m6g7-h3h5-f8m9"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Run-time target exclusions leak between concurrent transactions</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-jm7g-xc3j-9mh6|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-jm7g-xc3j-9mh6</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-jm7g-xc3j-9mh6"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Request header values keep leading and trailing white space</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-jmf7-m387-vqrx|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-jmf7-m387-vqrx</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-jmf7-m387-vqrx"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. t:normalizePath drops the trailing slash after a final dot segment</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-j6rf-42cg-5962|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-j6rf-42cg-5962</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-j6rf-42cg-5962"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Long multipart part-header line is not flagged</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-j7x2-x46f-qhcq|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-j7x2-x46f-qhcq</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-j7x2-x46f-qhcq"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. The @rx operator never sets the ninth capture group TX:9</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-j2rx-6h9q-w52p|Coraza WAF</id><title>[LOW] Coraza WAF: GHSA-j2rx-6h9q-w52p</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-j2rx-6h9q-w52p"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. http middleware copies the buffered response body again on every write after a failed copy</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-hr3f-35xh-wv3h|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-hr3f-35xh-wv3h</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-hr3f-35xh-wv3h"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. XML body processor removes leading line breaks from text values</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-hc98-vpwq-5cjf|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-hc98-vpwq-5cjf</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-hc98-vpwq-5cjf"/><summary>vulnerable &gt;= 3.2.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation applies ARGS_NAMES exclusions to ARGS and the reverse</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-hxv9-gx4h-hpw4|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-hxv9-gx4h-hpw4</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-hxv9-gx4h-hpw4"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. String operators expand a multi-token macro argument once per inspected value</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-hc79-f2w8-647r|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-hc79-f2w8-647r</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-hc79-f2w8-647r"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. t:utf8toUnicode replaces invalid UTF-8 bytes with a substitute instead of keeping them</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-h7vp-j6r6-8762|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-h7vp-j6r6-8762</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-h7vp-j6r6-8762"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation reports the split ARGS halves as the matched variable name</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-g7hv-f99m-66cc|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-g7hv-f99m-66cc</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-g7hv-f99m-66cc"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. A solo allow also skips the rules of the logging phase</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-h6jr-ffqg-x3gx|Coraza WAF</id><title>[HIGH] Coraza WAF: GHSA-h6jr-ffqg-x3gx</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-h6jr-ffqg-x3gx"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. JSON body processor copies key paths with quadratic cost</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-gvqj-wf68-gqjj|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-gvqj-wf68-gqjj</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-gvqj-wf68-gqjj"/><summary>vulnerable &gt;= 3.8.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart part with filename* is filed as a file while Go net/http reads it as a form field</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-h3h6-2x2h-533p|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-h3h6-2x2h-533p</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-h3h6-2x2h-533p"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. skip shifts to the next rule when a rule in its window was removed at run time</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-gf8v-w523-3m8g|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-gf8v-w523-3m8g</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-gf8v-w523-3m8g"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. JSON body processor rescans nested values once per enclosing level</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-gj8p-9j3j-m438|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-gj8p-9j3j-m438</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-gj8p-9j3j-m438"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. @rx patterns with non-UTF-8 byte escapes are compiled without the dotall and multiline flags</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-g553-2pgc-rw6v|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-g553-2pgc-rw6v</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-g553-2pgc-rw6v"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Opaque request target leaves REQUEST_FILENAME empty and sets no parse error</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-f93x-hc58-5f9r|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-f93x-hc58-5f9r</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-f93x-hc58-5f9r"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. REQUEST_URI keeps the scheme and host of an absolute-form request target</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-g26p-w5j7-2g8j|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-g26p-w5j7-2g8j</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-g26p-w5j7-2g8j"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase build counts &amp;ARGS and &amp;ARGS_NAMES per source instead of in total</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-f668-j86x-788r|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-f668-j86x-788r</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-f668-j86x-788r"/><summary>vulnerable &gt;= 3.7.0, &lt;= 3.8.1, fixed in 3.8.2. @rx sends patterns with braced code-point escapes to the byte matcher</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-f765-73xr-67p8|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-f765-73xr-67p8</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-f765-73xr-67p8"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Rule parser drops a trailing blank from operator arguments</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-f4pr-472q-gvj5|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-f4pr-472q-gvj5</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-f4pr-472q-gvj5"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart boundary parameter read differently by other parsers is not flagged</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-f4rm-534x-hp48|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-f4rm-534x-hp48</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-f4rm-534x-hp48"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. utf8toUnicode replaces invalid and overlong UTF-8 bytes with U+FFFD</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-crm5-pjpw-px82|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-crm5-pjpw-px82</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-crm5-pjpw-px82"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. t:removeComments does not remove a comment that starts right after another one</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-cg77-q7qh-7w58|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-cg77-q7qh-7w58</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-cg77-q7qh-7w58"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart boundary text inside a line is not flagged</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-cj6x-9248-qp4j|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-cj6x-9248-qp4j</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-cj6x-9248-qp4j"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. XML body processor accepts undeclared entity references without a parse error</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-99wj-4rm8-hm5q|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-99wj-4rm8-hm5q</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-99wj-4rm8-hm5q"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Collection keys that are not valid UTF-8 fold to the same lowercase key</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-cg23-cv27-838v|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-cg23-cv27-838v</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-cg23-cv27-838v"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. t:lowercase and t:uppercase rewrite non-ASCII and invalid UTF-8 bytes</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-c7fr-6q72-h2xw|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-c7fr-6q72-h2xw</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-c7fr-6q72-h2xw"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. @rx does not expand macros in its pattern</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-9833-hx75-8r3x|Coraza WAF</id><title>[HIGH] Coraza WAF: GHSA-9833-hx75-8r3x</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-9833-hx75-8r3x"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart part name is lower-cased once per part header, giving quadratic CPU cost</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-9qv4-x33h-8gwq|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-9qv4-x33h-8gwq</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-9qv4-x33h-8gwq"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. A raw # in the request target hides the query string from rules</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-94qx-v882-xgh3|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-94qx-v882-xgh3</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-94qx-v882-xgh3"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. OCSF audit log formatter dereferences missing match data</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-92h4-p5g8-m828|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-92h4-p5g8-m828</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-92h4-p5g8-m828"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. A backslash at the end of a quoted action value hides the actions after it</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-9275-h9m8-p6rh|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-9275-h9m8-p6rh</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-9275-h9m8-p6rh"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. HTTP middleware passes uninspected request trailers to the handler</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-8r4w-h428-g8g3|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-8r4w-h428-g8g3</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-8r4w-h428-g8g3"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. XML text split by comments or CDATA is not joined for inspection</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-8j8m-6h6g-rfcc|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-8j8m-6h6g-rfcc</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-8j8m-6h6g-rfcc"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart filename parameter with non-standard spacing is not flagged</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-8f8p-rc9h-jxfx|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-8f8p-rc9h-jxfx</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-8f8p-rc9h-jxfx"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. @validateSchema shares a compiled schema across transactions without locking</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-8xm8-jx8h-fq66|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-8xm8-jx8h-fq66</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-8xm8-jx8h-fq66"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. HTTP middleware leaves SERVER_ADDR and SERVER_PORT empty</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-8cw8-7vc3-56pv|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-8cw8-7vc3-56pv</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-8cw8-7vc3-56pv"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Single quotes in multipart Content-Disposition make Coraza and PHP disagree on field or file</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-7xrh-q7wf-g6rf|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-7xrh-q7wf-g6rf</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-7xrh-q7wf-g6rf"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart FILES_SIZES overwrite lets a same-name file bypass per-file size rules</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-7325-r9vj-cgpp|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-7325-r9vj-cgpp</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-7325-r9vj-cgpp"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. HTTP middleware leaves Host out of REQUEST_HEADERS when its value is empty</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-79xr-gp55-gvjv|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-79xr-gp55-gvjv</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-79xr-gp55-gvjv"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. FULL_REQUEST, AUTH_TYPE and PATH_INFO are never populated</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-77r9-6fg8-qc32|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-77r9-6fg8-qc32</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-77r9-6fg8-qc32"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. t:removeComments ends a C-style comment at an HTML comment terminator</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-77g8-6c73-226c|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-77g8-6c73-226c</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-77g8-6c73-226c"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. TX:0 to TX:10 exist before any capture, so a rule counting a missing capture never matches</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-6qxq-vj9m-fwjv|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-6qxq-vj9m-fwjv</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-6qxq-vj9m-fwjv"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart part header name containing a space raises no MULTIPART_STRICT_ERROR</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-6vgf-w5jm-c73f|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-6vgf-w5jm-c73f</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-6vgf-w5jm-c73f"/><summary>vulnerable &gt;= 3.8.0, &lt;= 3.8.1, fixed in 3.8.2. t:normalizePathWin drops the parent reference of a drive-relative path</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-6x9j-3xrj-6429|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-6x9j-3xrj-6429</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-6x9j-3xrj-6429"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart processor misreads Content-Disposition parameter names and types</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-7734-j387-57m9|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-7734-j387-57m9</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-7734-j387-57m9"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Body processor selection rules miss a Content-Type with leading Unicode white space</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-6mcm-5v9h-vh74|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-6mcm-5v9h-vh74</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-6mcm-5v9h-vh74"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart part-header lines ended by a bare LF are not flagged</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-6qr9-75qr-2cxg|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-6qr9-75qr-2cxg</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-6qr9-75qr-2cxg"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Folded multipart part header lines do not set MULTIPART_STRICT_ERROR</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-5cfh-hv76-qvwv|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-5cfh-hv76-qvwv</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-5cfh-hv76-qvwv"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. HTTP middleware rebuilds a request-target that starts with // as an absolute URI</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-476w-rjr7-28gj|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-476w-rjr7-28gj</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-476w-rjr7-28gj"/><summary>vulnerable &gt;= 3.2.0, &lt;= 3.8.1, fixed in 3.8.2. http middleware leaves response headers with non-canonical keys in place after an interruption</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-4hh9-mcr9-r7qf|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-4hh9-mcr9-r7qf</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-4hh9-mcr9-r7qf"/><summary>vulnerable &gt;= 3.1.0, &lt;= 3.8.1, fixed in 3.8.2. HTTP middleware sends response headers that phase 3 did not inspect</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-46hp-fr95-c3w9|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-46hp-fr95-c3w9</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-46hp-fr95-c3w9"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Relative setvar wraps a TX counter on integer overflow</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-5jrw-38v3-xj72|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-5jrw-38v3-xj72</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-5jrw-38v3-xj72"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation skips chained targets that are filled after the chain&#x27;s first phase</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-5jw3-qm44-qcxx|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-5jw3-qm44-qcxx</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-5jw3-qm44-qcxx"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. urlencoded body processor drops an argument whose name differs from another only in letter case</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3vxq-gfx4-w82x|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-3vxq-gfx4-w82x</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-3vxq-gfx4-w82x"/><summary>vulnerable &gt;= 3.8.0, &lt;= 3.8.1, fixed in 3.8.2. Cookie parser trims a leading space that net/http keeps in the cookie value</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3pmc-j95f-gx8g|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-3pmc-j95f-gx8g</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-3pmc-j95f-gx8g"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multipart body that ends inside a part header block is not flagged</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3hrg-2gr4-m5mx|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-3hrg-2gr4-m5mx</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-3hrg-2gr4-m5mx"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation drops ARGS_PATH from rules that target ARGS</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3mq2-3vv7-mcf8|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-3mq2-3vv7-mcf8</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-3mq2-3vv7-mcf8"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. setenv does not expand macros in the variable name</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3jc2-52pg-prmc|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-3jc2-52pg-prmc</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-3jc2-52pg-prmc"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. @validateSchema validates the parsed request body instead of the rule&#x27;s variable</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3mv2-px53-9pfm|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-3mv2-px53-9pfm</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-3mv2-px53-9pfm"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. @validateNid stops after ten candidates and numbers its capture by candidate</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-4346-9327-m44c|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-4346-9327-m44c</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-4346-9327-m44c"/><summary>vulnerable &gt;= 3.2.0, &lt;= 3.8.1, fixed in 3.8.2. Target exclusions ignore case in builds with case-sensitive argument keys</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-44c3-hgxx-vp28|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-44c3-hgxx-vp28</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-44c3-hgxx-vp28"/><summary>vulnerable &gt;= 3.4.0, &lt;= 3.8.1, fixed in 3.8.2. @validateSchema validates JSON documents of unbounded width</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-27h8-q3p9-wx4g|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-27h8-q3p9-wx4g</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-27h8-q3p9-wx4g"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. MATCHED_VAR_NAME reports REQUEST_XML for a match through XML</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-2ch7-3w32-hp44|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-2ch7-3w32-hp44</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-2ch7-3w32-hp44"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. XML body processor does not normalise whitespace in attribute values</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-2vq9-cx49-g4gr|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-2vq9-cx49-g4gr</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-2vq9-cx49-g4gr"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. @restpath matches its path template anywhere in the value, not from the start</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3h53-cwpg-pcm8|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-3h53-cwpg-pcm8</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-3h53-cwpg-pcm8"/><summary>vulnerable &gt;= 3.3.3, &lt;= 3.8.1, fixed in 3.8.2. @inspectFile treats a non-zero exit status as no match</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-2pff-7gg5-xxqp|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-2pff-7gg5-xxqp</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-2pff-7gg5-xxqp"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation skips the last chain rule&#x27;s actions when a chain is re-evaluated</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3gxj-xf5g-hxv4|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-3gxj-xf5g-hxv4</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-3gxj-xf5g-hxv4"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. Multiphase evaluation runs rules before the variables in their macros are set</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-3c8f-9qqq-84pv|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-3c8f-9qqq-84pv</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-3c8f-9qqq-84pv"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. ARGS_COMBINED_SIZE does not count the values in ARGS_PATH</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-269p-8pf3-v476|Coraza WAF</id><title>[HIGH] Coraza WAF: GHSA-269p-8pf3-v476</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-269p-8pf3-v476"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. matchVariable keeps one copy of a long variable key per matched value</summary></entry>
+<entry><id>urn:openpanel-vulnfeed:GHSA-vxff-vvgh-c3c4|Coraza WAF</id><title>[MEDIUM] Coraza WAF: GHSA-vxff-vvgh-c3c4</title>
+<updated>2026-12-16T16:00:40+00:00</updated><link href="https://github.com/corazawaf/coraza/security/advisories/GHSA-vxff-vvgh-c3c4"/><summary>vulnerable &gt;= 3.0.0, &lt;= 3.8.1, fixed in 3.8.2. MATCHED_VAR_NAME has no colon for a collection element with an empty key</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:CVE-2026-31789|corentinth/it-tools:latest|libcrypto3</id><title>[CRITICAL] corentinth/it-tools:latest: CVE-2026-31789</title>
 <updated>2026-12-15T06:48:44+00:00</updated><link href="https://avd.aquasec.com/nvd/cve-2026-31789"/><summary>Affects our version. libcrypto3 3.3.2-r0, fixed in 3.3.7-r0. openssl: OpenSSL: Heap buffer overflow on 32-bit systems from large X.509 certificate processing</summary></entry>
 <entry><id>urn:openpanel-vulnfeed:CVE-2026-31789|corentinth/it-tools:latest|libssl3</id><title>[CRITICAL] corentinth/it-tools:latest: CVE-2026-31789</title>
@@ -405,211 +605,4 @@ This issue affects MediaWiki: from * before 1.39.14, 1.43.4, 1.44.1.</summary></
 </summary></entry>
 <entry><id>urn:openpanel-vulnfeed:CVE-2025-61637|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-61637</title>
 <updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-61637"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.Action/mediawiki.Action</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-61638|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-61638</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-61638"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki, Wikimedia Foundation Parsoid. This vulnerability is associated with program files includes/parser/S</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-61639|MediaWiki</id><title>[LOW] MediaWiki: CVE-2025-61639</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-61639"/><summary>version not pinned, check. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/logging/ManualLogEntry.Php, includes/recentchanges/RecentChangeFactory.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-61640|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-61640</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-61640"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.Rcfilters/ui/RclToOrFro</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-61641|MediaWiki</id><title>[LOW] MediaWiki: CVE-2025-61641</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-61641"/><summary>version not pinned, check. Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/api/ApiQueryAllPages.Php.
-
-This issue affects MediaWiki: from * before 1.39.14, 1.43.4, 1.44.1.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-61642|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-61642</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-61642"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/htmlform/CodexHTMLForm.Php, includes/h</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-61643|MediaWiki</id><title>[LOW] MediaWiki: CVE-2025-61643</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-61643"/><summary>version not pinned, check. Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/recentchanges/RecentChangeRCFeedNotifier.Php.
-
-This issue affects MediaWiki: from * before 1.39.14, 1.43.4, 1.44.1.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-11261|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-11261</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-11261"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.Language/mediawiki.Lang</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-61645|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-61645</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-61645"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/pager/CodexTablePager.Php.
-
-This issue</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-61646|MediaWiki</id><title>[LOW] MediaWiki: CVE-2025-61646</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-61646"/><summary>version not pinned, check. Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/RecentChanges/EnhancedChangesList.Php.
-
-This issue affects MediaWiki: from * before 1.39.14, 1.43.4, 1.44.1.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-67475|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-67475</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-67475"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/CommentFormatter/CommentParser.Php.
-
-T</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-67476|MediaWiki</id><title>[LOW] MediaWiki: CVE-2025-67476</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-67476"/><summary>version not pinned, check. Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/Import/ImportableOldRevisionImporter.Php.
-
-This issue affects MediaWiki: from * before 1.44.3, 1.45.1.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-67477|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-67477</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-67477"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.Special.Apisandbox/ApiS</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-67480|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-67480</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-67480"/><summary>version not pinned, check. Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/Api/ApiQueryRevisionsBase.Php.
-
-This issue affects MediaWiki: from * before 1.39.16, 1.43.6, 1.44.3, 1.45.1.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-67481|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-67481</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-67481"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.JqueryMsg/mediawiki.Jqu</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-67483|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-67483</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-67483"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.Page.Preview.Js.
-
-This </summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2025-67484|MediaWiki</id><title>[NONE] MediaWiki: CVE-2025-67484</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2025-67484"/><summary>version not pinned, check. Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/Api/ApiFormatXml.Php.
-
-This issue affects MediaWiki: from * before 1.39.16, 1.43.6, 1.44.3, 1.45.1.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-34087|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-34087</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-34087"/><summary>version not pinned, check. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation OATHAuth.
-
-This issue affects OATHAuth: from * before 1.43.7, 1.44.4, 1.45.2.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-34088|MediaWiki</id><title>[LOW] MediaWiki: CVE-2026-34088</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-34088"/><summary>version not pinned, check. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.
-
-This issue affects MediaWiki: from * before 1.43.7, 1.44.4, 1.45.2.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-34091|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-34091</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-34091"/><summary>version not pinned, check. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.
-
-This issue affects MediaWiki: from * before 1.43.7, 1.44.4, 1.45.2.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-34092|MediaWiki</id><title>[LOW] MediaWiki: CVE-2026-34092</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-34092"/><summary>version not pinned, check. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files includes/Skin/Skin.Php.
-
-
-
-This issue affects MediaWiki: from * before 1.43.7,</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-34093|MediaWiki</id><title>[LOW] MediaWiki: CVE-2026-34093</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-34093"/><summary>version not pinned, check. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files includes/Specials/SpecialUserRights.Php.
-
-
-
-This issue affects MediaWiki: from</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-34094|MediaWiki</id><title>[LOW] MediaWiki: CVE-2026-34094</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-34094"/><summary>version not pinned, check. Vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files includes/Page/Article.Php.
-
-
-
-This issue affects MediaWiki: from * before 1.43.7, 1.44.4, 1.45.2.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-34095|MediaWiki</id><title>[NONE] MediaWiki: CVE-2026-34095</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-34095"/><summary>version not pinned, check. Vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files includes/Actions/ActionEntryPoint.Php, includes/Request/FauxResponse.Php.
-
-
-
-This issue affects MediaWiki: from * before 1.43.7, 1.44.4, </summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58518|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58518</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58518"/><summary>version not pinned, check. Cross-Site request forgery (CSRF) vulnerability in The Wikimedia Foundation Mediawiki - RedirectManager Extension allows Cross Site Request Forgery.
-
-This issue affects Mediawiki - RedirectManager Extension: from * before 1.3.3.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-13706|MediaWiki</id><title>[NONE] MediaWiki: CVE-2026-13706</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-13706"/><summary>version not pinned, check. Improper input validation vulnerability in Wikimedia Foundation UrlShortener.
-
- This vulnerability is associated with program files includes/UrlShortenerUtils.Php.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-13707|MediaWiki</id><title>[NONE] MediaWiki: CVE-2026-13707</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-13707"/><summary>version not pinned, check. Session fixation vulnerability in Wikimedia Foundation OAuth.
-
- This vulnerability is associated with program files src/Backend/MWOAuthServer.Php.
-
-
-
-This issue affects OAuth: from * through 1.46.0, 1.45.4, 1.44.6, 1.43.9.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58024|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58024</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58024"/><summary>version not pinned, check. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files includes/Api/ApiUserrights.Php.
-
-
-
-This issue affects MediaWiki: from * before</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58025|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58025</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58025"/><summary>version not pinned, check. Deserialization of untrusted data vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files includes/Import/WikiImporter.Php, includes/Import/WikiRevision.Php, includes/Logging/LogEntryBase.Php.
-</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58026|MediaWiki</id><title>[NONE] MediaWiki: CVE-2026-58026</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58026"/><summary>version not pinned, check. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files includes/Parser/Parser.Php.
-
-
-
-This issue affects MediaWiki: from * before 1.4</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58027|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58027</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58027"/><summary>version not pinned, check. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation AbuseFilter.
-
- This vulnerability is associated with program files includes/Api/QueryAbuseFilters.Php.
-
-
-
-This issue affects AbuseFilter: from </summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58028|MediaWiki</id><title>[NONE] MediaWiki: CVE-2026-58028</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58028"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki, Wikimedia Foundation CentralAuth.
-
- This vulnerability is associated with program files includes/Ap</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58029|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58029</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58029"/><summary>version not pinned, check. Vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files includes/Api/ApiChangeAuthenticationData.Php, includes/Api/ApiLinkAccount.Php, includes/Api/ApiRemoveAuthenticationData.Php, includes/Spe</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58030|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58030</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58030"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation SyntaxHighlight_GeSHi.
-
- This vulnerability is associated with program files includes/SyntaxHighlight.Php.
-
-
-
-</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58032|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58032</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58032"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files resources/src/mediawiki.Api/index.Js.
-
-
-
-This</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58033|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58033</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58033"/><summary>version not pinned, check. Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files includes/Actions/InfoAction.Php.
-
-
-
-This issue affects MediaWiki: from * befor</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58037|MediaWiki</id><title>[NONE] MediaWiki: CVE-2026-58037</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58037"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation MediaWiki.
-
- This vulnerability is associated with program files includes/Language/Language.Php, includes/Logg</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58038|MediaWiki</id><title>[NONE] MediaWiki: CVE-2026-58038</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58038"/><summary>version not pinned, check. Improper Neutralization of Input During Web Page Generation (XSS or &#x27;Cross-site Scripting&#x27;) vulnerability in Wikimedia Foundation timeline.
-
- This vulnerability is associated with program files includes/Timeline.Php, scripts/EasyTimeline.Pl</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-8857|MediaWiki</id><title>[NONE] MediaWiki: CVE-2026-8857</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-8857"/><summary>version not pinned, check. A vulnerability in Wikimedia Foundation timeline.
-
- This vulnerability is associated with program files scripts/EasyTimeline.Pl, includes/Timeline.Php.
-
-
-
-This issue affects timeline: from * before 1.46.0, 1.45.4, 1.44.6, 1.43.9.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58520|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58520</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58520"/><summary>version not pinned, check. URL redirection to untrusted site (&#x27;open redirect&#x27;) vulnerability in The Wikimedia Foundation Mediawiki - UrlShortener Extension allows Cross-Site Flashing.
-
-This issue affects Mediawiki - UrlShortener Extension: from * before 1.43.9, 1.44.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58521|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58521</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58521"/><summary>version not pinned, check. Improper neutralization of special elements used in an SQL command (&#x27;SQL injection&#x27;) vulnerability in The Wikimedia Foundation Mediawiki - Cargo Extension allows SQL Injection.
-
-This issue affects Mediawiki - Cargo Extension: from * before </summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-14358|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-14358</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-14358"/><summary>version not pinned, check. Improper neutralization of input during web page generation (&#x27;cross-site scripting&#x27;) vulnerability in The Wikimedia Foundation Mediawiki - Charts Extension allows Cross-Site Scripting (XSS).
-
-This issue affects Mediawiki - Charts Extension:</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-58517|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-58517</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58517"/><summary>version not pinned, check. Improper neutralization of input terminators vulnerability in The Wikimedia Foundation Mediawiki - WikiLambda Extension allows Authentication Bypass.
-
-This issue affects Mediawiki - WikiLambda Extension: from * before 1.43.9,1.44.6,1.45.4.</summary></entry>
-<entry><id>urn:openpanel-vulnfeed:CVE-2026-14363|MediaWiki</id><title>[MEDIUM] MediaWiki: CVE-2026-14363</title>
-<updated>2026-12-15T06:48:44+00:00</updated><link href="https://nvd.nist.gov/vuln/detail/CVE-2026-14363"/><summary>version not pinned, check. Improper neutralization of special elements used in an SQL command (&#x27;SQL injection&#x27;) vulnerability in The Wikimedia Foundation Mediawiki - Cargo Extension allows SQL Injection.
-
-This issue affects Mediawiki - Cargo Extension: from * before </summary></entry>
 </feed>
