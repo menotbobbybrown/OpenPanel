@@ -1,5 +1,131 @@
 [
 {
+"key": "CVE-2026-140097|flowiseai/flowise:latest|vite",
+"id": "CVE-2026-140097",
+"component": "flowiseai/flowise:latest",
+"source": "trivy",
+"title": "vite: vite-plus: Vite: Remote code execution using `__vite-browser-external` virtual module",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "vite",
+"installed": "4.5.14",
+"fixed": "8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6",
+"detail": "vite 4.5.14, fixed in 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6",
+"url": "https://avd.aquasec.com/nvd/cve-2026-140097",
+"published": "2026-11-30T23:17:24.23Z",
+"aliases": [],
+"first_seen": "2026-12-17T11:43:03+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-145924|phpmyadmin:latest|linux-libc-dev",
+"id": "CVE-2026-145924",
+"component": "phpmyadmin:latest",
+"source": "trivy",
+"title": "In the Linux kernel, the following vulnerability has been resolved:  x ...",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.12.118-1",
+"fixed": "6.12.122-1",
+"detail": "linux-libc-dev 6.12.118-1, fixed in 6.12.122-1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-145924",
+"published": "2026-12-10T09:17:36.08Z",
+"aliases": [],
+"first_seen": "2026-12-17T11:43:03+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-146213|phpmyadmin:latest|linux-libc-dev",
+"id": "CVE-2026-146213",
+"component": "phpmyadmin:latest",
+"source": "trivy",
+"title": "kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.12.118-1",
+"fixed": "6.12.122-1",
+"detail": "linux-libc-dev 6.12.118-1, fixed in 6.12.122-1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-146213",
+"published": "2026-12-16T16:19:45.193Z",
+"aliases": [],
+"first_seen": "2026-12-17T11:43:03+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-145924|roundcube/roundcubemail:latest|linux-libc-dev",
+"id": "CVE-2026-145924",
+"component": "roundcube/roundcubemail:latest",
+"source": "trivy",
+"title": "In the Linux kernel, the following vulnerability has been resolved:  x ...",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.12.121-1",
+"fixed": "6.12.122-1",
+"detail": "linux-libc-dev 6.12.121-1, fixed in 6.12.122-1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-145924",
+"published": "2026-12-10T09:17:36.08Z",
+"aliases": [],
+"first_seen": "2026-12-17T11:43:03+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-146213|roundcube/roundcubemail:latest|linux-libc-dev",
+"id": "CVE-2026-146213",
+"component": "roundcube/roundcubemail:latest",
+"source": "trivy",
+"title": "kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.12.121-1",
+"fixed": "6.12.122-1",
+"detail": "linux-libc-dev 6.12.121-1, fixed in 6.12.122-1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-146213",
+"published": "2026-12-16T16:19:45.193Z",
+"aliases": [],
+"first_seen": "2026-12-17T11:43:03+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-145924|varnish:stable|linux-libc-dev",
+"id": "CVE-2026-145924",
+"component": "varnish:stable",
+"source": "trivy",
+"title": "In the Linux kernel, the following vulnerability has been resolved:  x ...",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.12.121-1",
+"fixed": "6.12.122-1",
+"detail": "linux-libc-dev 6.12.121-1, fixed in 6.12.122-1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-145924",
+"published": "2026-12-10T09:17:36.08Z",
+"aliases": [],
+"first_seen": "2026-12-17T11:43:03+00:00",
+"status": "open"
+},
+{
+"key": "CVE-2026-146213|varnish:stable|linux-libc-dev",
+"id": "CVE-2026-146213",
+"component": "varnish:stable",
+"source": "trivy",
+"title": "kernel: kernel: Out-of-bounds memory write in NVMe over TCP target via header digest enabling",
+"severity": "CRITICAL",
+"affected": true,
+"pkg": "linux-libc-dev",
+"installed": "6.12.121-1",
+"fixed": "6.12.122-1",
+"detail": "linux-libc-dev 6.12.121-1, fixed in 6.12.122-1",
+"url": "https://avd.aquasec.com/nvd/cve-2026-146213",
+"published": "2026-12-16T16:19:45.193Z",
+"aliases": [],
+"first_seen": "2026-12-17T11:43:03+00:00",
+"status": "open"
+},
+{
 "key": "GHSA-rfgr-cjwv-66j6|mobile-app|semver",
 "id": "GHSA-rfgr-cjwv-66j6",
 "aliases": [
@@ -5845,235 +5971,5 @@
 "since": "2026-12-11",
 "patch": "php-builder/0255-Avoid-state-corruption-via-bailout.patch"
 }
-},
-{
-"key": "CVE-2026-132165|Drupal",
-"id": "CVE-2026-132165",
-"component": "Drupal",
-"source": "nvd",
-"title": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22",
-"severity": "CRITICAL",
-"score": 9.8,
-"ranges": [
-{
-"v": "*",
-"ee": "10.6.22"
-},
-{
-"v": "*",
-"si": "11.0.0",
-"ee": "11.3.22"
-},
-{
-"v": "*",
-"si": "11.4.0",
-"ee": "11.4.13"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-"published": "2026-11-26T01:17:10.290",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-136716|Drupal",
-"id": "CVE-2026-136716",
-"component": "Drupal",
-"source": "nvd",
-"title": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.",
-"severity": "CRITICAL",
-"score": 9.8,
-"ranges": [
-{
-"v": "*",
-"ee": "10.6.23"
-},
-{
-"v": "*",
-"si": "11.0.0",
-"ee": "11.3.23"
-},
-{
-"v": "*",
-"si": "11.4.0",
-"ee": "11.4.14"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-"published": "2026-11-26T01:17:10.517",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-73371|Joomla",
-"id": "CVE-2026-73371",
-"component": "Joomla",
-"source": "nvd",
-"title": "Joomla! Core - [20260808] - Improper ACL checks for batch copy actions in Joomla 4.0.0-5.4.7, 6.0.0-6.2.0 - An improper access check allows unauthorized users to perform copy batch operations on uneditable items.",
-"severity": "MEDIUM",
-"score": 5.1,
-"ranges": [
-{
-"v": "*",
-"si": "4.0.0",
-"ei": "5.4.8"
-},
-{
-"v": "*",
-"si": "6.0.0",
-"ei": "6.1.3"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-73371",
-"published": "2026-08-18T16:18:17.040",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2026-133073|Moodle",
-"id": "CVE-2026-133073",
-"component": "Moodle",
-"source": "nvd",
-"title": "A flaw was found in Moodle's single view grade report web service. A missing authorization check allows authenticated students to view the names of all grade items in a course, including those configured to be hidden. This vulnerability lea",
-"severity": "MEDIUM",
-"score": 4.3,
-"ranges": [
-{
-"v": "*",
-"ee": "4.5.16"
-},
-{
-"v": "*",
-"si": "5.0.0",
-"ee": "5.1.0"
-},
-{
-"v": "*",
-"se": "5.1.0",
-"ee": "5.1.9"
-},
-{
-"v": "*",
-"si": "5.2.0",
-"ee": "5.2.5"
-},
-{
-"v": "*",
-"si": "5.3.0",
-"ee": "5.3.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133073",
-"published": "2026-11-19T16:21:21.270",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61634|MediaWiki",
-"id": "CVE-2025-61634",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/Rest/Handler/PageHTMLHandler.Php.\n\nThis issue affects MediaWiki: from * before 1.39.14, 1.43.4, 1.44.1.",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.14"
-},
-{
-"v": "*",
-"si": "1.39.15",
-"ee": "1.43.4"
-},
-{
-"v": "*",
-"si": "1.43.5",
-"ee": "1.44.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61634",
-"published": "2026-02-03T00:16:08.630",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61636|MediaWiki",
-"id": "CVE-2025-61636",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files includes/htmlform/fields/HTMLButtonField.Php.\n\n",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.14"
-},
-{
-"v": "*",
-"si": "1.39.15",
-"ee": "1.43.4"
-},
-{
-"v": "*",
-"si": "1.43.5",
-"ee": "1.44.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61636",
-"published": "2026-02-03T00:16:09.317",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
-},
-{
-"key": "CVE-2025-61637|MediaWiki",
-"id": "CVE-2025-61637",
-"component": "MediaWiki",
-"source": "nvd",
-"title": "Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in Wikimedia Foundation MediaWiki. This vulnerability is associated with program files resources/src/mediawiki.Action/mediawiki.Action",
-"severity": "NONE",
-"score": 0.0,
-"ranges": [
-{
-"v": "*",
-"ee": "1.39.14"
-},
-{
-"v": "*",
-"si": "1.39.15",
-"ee": "1.43.4"
-},
-{
-"v": "*",
-"si": "1.43.5",
-"ee": "1.44.1"
-}
-],
-"url": "https://nvd.nist.gov/vuln/detail/CVE-2025-61637",
-"published": "2026-02-03T00:16:09.480",
-"aliases": [],
-"affected": null,
-"detail": "version not pinned, check",
-"first_seen": "2026-12-15T06:48:44+00:00",
-"status": "open"
 }
 ]
